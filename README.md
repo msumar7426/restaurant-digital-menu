@@ -59,7 +59,6 @@ Web_Project/
 ├── database/restaurant.db  SQLite database (created at first run)
 ├── db.js                   Table creation and sample data
 ├── server.js               Express API, login, QR generation, static pages
-├── CLAUDE.md               Official Karpathy-inspired project guidelines
 ├── VIVA_GUIDE.md           Student-friendly project explanation and viva prep
 ├── PROJECT_REPORT.md       Project report
 └── PROJECT_EXPLANATION.md  Plain-language explanation for the professor
