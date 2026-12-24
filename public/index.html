@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the Smoke & Flame Kitchen menu and order from your table.">
+  <title>Smoke & Flame Kitchen — Menu</title><link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header menu-header">
+    <nav class="header-left" aria-label="Menu navigation"><a href="#menu">Our menu</a><a href="#visit">Visit</a></nav>
+    <a class="wordmark" href="/">Smoke &amp; Flame</a>
+    <nav class="header-right" aria-label="Ordering"><a href="#share-menu">Share QR</a><a class="cart-link" href="/cart.html">Bag <span id="cart-count">0</span></a></nav>
+  </header>
+  <main>
+    <section class="hero" id="story"><div class="hero-copy">
+      <p class="hero-label">Smoke &amp; Flame Kitchen</p>
+      <h1>Order from<br>your table.</h1>
+      <p class="hero-description">Scan the menu, choose your dishes and send your order straight to the kitchen.</p>
+      <a class="button hero-button" href="#menu">Explore the menu</a>
+    </div></section>
+    <section class="menu-section" id="menu"><div class="section-heading"><h2>The menu</h2><label class="search-box"><input id="search" type="search" placeholder="Search dishes" aria-label="Search menu"></label></div>
+      <div class="category-list" id="categories" aria-label="Food categories"><button class="category-chip active" data-category="all">Everything</button></div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite"><p class="muted">Loading today's menu…</p></div>
+    </section>
+    <section class="closing-note" id="visit"><div><h2>Visit Smoke &amp; Flame Kitchen</h2><p>Open daily, 12 pm – 11 pm.</p><p>Ask our team about ingredients or allergies before you order.</p>
+      <details class="menu-share" id="share-menu"><summary>Share the menu by QR</summary><p>Scan with a phone connected to the same Wi-Fi.</p><img id="menu-qr-image" alt="QR code for the customer menu" hidden><p id="menu-qr-message" role="status"></p><a id="download-menu-qr" class="button button-outline" download="smoke-and-flame-menu-qr.png" hidden>Download QR code</a></details>
+      </div><img class="visit-photo" src="/images/restaurant-hero.jpg" alt="A plated meal with fresh vegetables" loading="lazy">
+    </section>
+  </main>
+  <footer><a class="wordmark" href="/">Smoke <span>&amp; Flame</span></a><nav aria-label="Restaurant information"><a href="/guest.html">Guest sign up</a><a href="/about.html">About us</a><a href="/contact.html">Contact us</a><a href="/privacy.html">Privacy policy</a></nav></footer>
+  <script src="/js/images.js" defer></script><script src="/js/menu.js" defer></script>
+</body>
+</html>

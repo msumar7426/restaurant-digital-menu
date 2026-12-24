@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guest sign up — Smoke &amp; Flame Kitchen</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header"><a class="wordmark" href="/">Smoke &amp; Flame</a><nav><a href="/">Back to menu</a></nav></header>
+  <main class="flow-page narrow-page">
+    <p class="eyebrow">Guest sign up</p>
+    <h1>Save your details.</h1>
+    <p class="intro">Save your name and table on this device to fill in checkout faster. You can also order without signing up.</p>
+    <form id="guest-form" class="checkout-form form-surface">
+      <label>Your name<input name="name" maxlength="80" required autocomplete="name"></label>
+      <label>Table number<input name="table" type="number" min="1" max="999" required></label>
+      <button class="button button-dark" type="submit">Save guest details</button>
+      <p id="guest-message" role="status"></p>
+      <button id="clear-guest" class="button button-outline" type="button" hidden>Clear saved details</button>
+    </form>
+  </main>
+  <footer><a class="wordmark" href="/">Smoke &amp; Flame</a><nav aria-label="Restaurant information"><a href="/guest.html">Guest sign up</a><a href="/about.html">About us</a><a href="/contact.html">Contact us</a><a href="/privacy.html">Privacy policy</a></nav></footer>
+  <script src="/js/guest.js" defer></script>
+</body>
+</html>

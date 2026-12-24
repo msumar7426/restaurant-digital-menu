@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team sign in — Smoke &amp; Flame Kitchen</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-body">
+  <main class="login-layout">
+    <div class="login-photo">
+      <a class="wordmark" href="/">Smoke &amp; Flame</a>
+      <p>Restaurant team</p>
+    </div>
+    <section class="login-card">
+      <p class="eyebrow">Owner access</p>
+      <h1>Welcome back.</h1>
+      <p class="muted">Sign in to manage your menu and incoming orders.</p>
+      <form id="login-form">
+        <label>Username<input name="username" required autocomplete="username" placeholder="Enter your username"></label>
+        <label>Password<input name="password" type="password" required autocomplete="current-password" placeholder="Enter your password"></label>
+        <p id="login-error" class="form-message" role="alert"></p>
+        <button class="button button-dark button-wide" type="submit">Sign in</button>
+      </form>
+      <a class="back-menu" href="/">Return to menu</a>
+    </section>
+  </main>
+  <script src="/js/admin.js" defer></script>
+</body>
+</html>
